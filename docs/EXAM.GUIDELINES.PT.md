@@ -1,6 +1,6 @@
 # WISE UP — DIRETRIZES DA PROVA — INTERMEDIATE 2—BOOK 2
 
-_(Escrito à mão na página: Nicolas Marques da Moura Barbosa)_
+_(Escrito à mão na página: Nicolas Marques de Moura Barbosa)_
 
 ## Gestão de Tempo e Negociação na Prática
 
