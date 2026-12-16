@@ -666,45 +666,11 @@
             .venn {
                 position: relative;
                 z-index: 2;
-                width: 128px;
+                display: block;
+                width: 138px;
                 height: 88px;
                 animation: floatY 5s ease-in-out infinite;
             }
-            .venn-circle {
-                position: absolute;
-                top: 8px;
-                width: 72px;
-                height: 72px;
-                border-radius: 50%;
-            }
-            .venn-blue {
-                left: 2px;
-                background: linear-gradient(135deg, #0071e3, #64d2ff);
-                box-shadow: 0 10px 24px rgba(0, 113, 227, 0.24);
-            }
-            .venn-green {
-                right: 2px;
-                background: linear-gradient(135deg, #34c759, #a7f3d0);
-                box-shadow: 0 10px 24px rgba(52, 199, 89, 0.22);
-                mix-blend-mode: multiply;
-                opacity: 0.9;
-            }
-            .venn-check {
-                position: absolute;
-                left: 50%;
-                top: 50%;
-                transform: translate(-50%, -50%);
-                width: 34px;
-                height: 34px;
-                border-radius: 50%;
-                background: #fff;
-                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                color: #0071e3;
-            }
-            .venn-check svg { width: 18px; height: 18px; display: block; }
             @keyframes floatY {
                 0%, 100% { transform: translateY(0); }
                 50% { transform: translateY(-6px); }
@@ -942,13 +908,28 @@
                 <section class="title-slide" data-transition="fade">
                     <div class="slide-inner">
                         <div class="title-emblem" aria-hidden="true">
-                            <div class="venn">
-                                <span class="venn-circle venn-blue"></span>
-                                <span class="venn-circle venn-green"></span>
-                                <span class="venn-check">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.3 4.3L19 7"/></svg>
-                                </span>
-                            </div>
+                            <svg class="venn" viewBox="0 0 220 140" role="img" aria-label="Objectives and relationship overlapping in a win-win agreement">
+        <defs>
+          <linearGradient id="vennBlue" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0071e3"/>
+            <stop offset="1" stop-color="#64d2ff"/>
+          </linearGradient>
+          <linearGradient id="vennGreen" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#34c759"/>
+            <stop offset="1" stop-color="#a7f3d0"/>
+          </linearGradient>
+          <linearGradient id="vennLens" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0a84c8"/>
+            <stop offset="1" stop-color="#2ea86a"/>
+          </linearGradient>
+          <clipPath id="vennClipBlue"><circle cx="82" cy="70" r="52"/></clipPath>
+        </defs>
+        <circle cx="82" cy="70" r="52" fill="url(#vennBlue)"/>
+        <circle cx="138" cy="70" r="52" fill="url(#vennGreen)"/>
+        <circle cx="138" cy="70" r="52" fill="url(#vennLens)" clip-path="url(#vennClipBlue)"/>
+        <circle cx="110" cy="70" r="19" fill="#ffffff"/>
+        <path d="M101.5 70.5l5.8 5.8L119.5 64.5" fill="none" stroke="#0071e3" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
                         </div>
                         <div class="kicker">Review 1–4 · Part 1</div>
                         <h1 class="words">
@@ -958,7 +939,7 @@
                             Time Management and Negotiation in Practice
                         </p>
                         <p class="name">
-                            Nicolas Marques de Moura Barbosa · Intermediate 2 —
+                            Nicolas Marques de Moura Barbosa · Intermediate 2 -
                             Book 2
                         </p>
                     </div>
@@ -1677,7 +1658,7 @@
                             </div>
                         </div>
                         <p class="name">
-                            Nicolas Marques de Moura Barbosa · Intermediate 2 —
+                            Nicolas Marques de Moura Barbosa · Intermediate 2 -
                             Book 2
                         </p>
                     </div>

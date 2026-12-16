@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Does somebody always have to lose? - Written Project</title>
+  <style>
+    :root {
+      --ink: #1d1d1f;
+      --muted: #6e6e73;
+      --soft: #86868b;
+      --line: #e5e5ea;
+      --blue: #0071e3;
+      --green: #248a3d;
+      --orange: #c93400;
+      --red: #d70015;
+      --purple: #6e5bc5;
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #e9ecf0;
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      padding: 20mm 21mm 18mm;
+      background: #ffffff;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+    }
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    @media screen {
+      body {
+        padding: 26px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+      }
+      .page {
+        box-shadow: 0 10px 38px rgba(0, 0, 0, 0.14);
+      }
+    }
+
+    @media print {
+      body { background: #ffffff; display: block; padding: 0; }
+      .page { box-shadow: none; margin: 0; }
+    }
+
+    /* ---------- Shared chrome ---------- */
+    .page-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 4mm;
+      border-bottom: 0.3mm solid var(--line);
+      margin-bottom: 10mm;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 8.2pt;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .brand-mark {
+      width: 14px;
+      height: 14px;
+      position: relative;
+      display: inline-block;
+    }
+    .brand-mark::before,
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      top: 1px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+    .brand-mark::before { left: 0; background: var(--blue); }
+    .brand-mark::after { right: 0; background: #34c759; }
+    .head-meta {
+      font-size: 8pt;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+    .page-foot {
+      position: absolute;
+      left: 21mm;
+      right: 21mm;
+      bottom: 10mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.6pt;
+      color: var(--soft);
+      letter-spacing: 0.02em;
+    }
+    .page-foot .dot { color: #c7c7cc; margin: 0 4px; }
+
+    /* ---------- Cover ---------- */
+    .cover {
+      padding: 20mm 21mm 18mm;
+      background:
+        radial-gradient(120mm 100mm at 100% 0%, rgba(0, 113, 227, 0.08), transparent 65%),
+        radial-gradient(120mm 100mm at 0% 100%, rgba(52, 199, 89, 0.08), transparent 65%),
+        #ffffff;
+      display: flex;
+      flex-direction: column;
+    }
+    .cover-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .cover-top .brand { font-size: 9pt; }
+    .cover-top .brand-mark { width: 16px; height: 16px; }
+    .cover-top .brand-mark::before,
+    .cover-top .brand-mark::after { width: 12px; height: 12px; }
+    .cover-top .meta {
+      font-size: 8pt;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+
+    .cover-main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding-bottom: 8mm;
+    }
+    .venn {
+      display: block;
+      width: 48mm;
+      height: 30.5mm;
+      margin-bottom: 11mm;
+    }
+
+    .cover-kicker {
+      font-size: 8.2pt;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 6mm;
+    }
+    .cover h1 {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+      font-size: 43pt;
+      font-weight: 700;
+      line-height: 1.04;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+      max-width: 155mm;
+    }
+    .cover-sub {
+      margin-top: 7mm;
+      font-size: 12.5pt;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: -0.01em;
+    }
+    .cover-author {
+      margin-top: 18mm;
+    }
+    .cover-author .name {
+      font-size: 11pt;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.005em;
+    }
+    .cover-author .course {
+      margin-top: 2mm;
+      font-size: 8.6pt;
+      font-weight: 500;
+      color: var(--soft);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .cover-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 8pt;
+      color: var(--soft);
+      letter-spacing: 0.03em;
+      padding-top: 5mm;
+      border-top: 0.3mm solid var(--line);
+    }
+
+    /* ---------- Essay pages ---------- */
+    .essay-kicker {
+      font-size: 8pt;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 4mm;
+    }
+    .essay h1 {
+      margin: 0 0 9mm;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+      font-size: 25pt;
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.032em;
+      color: var(--ink);
+    }
+    .essay p {
+      margin: 0 0 6mm;
+      font-size: 11.9pt;
+      line-height: 1.72;
+      letter-spacing: -0.005em;
+      color: var(--ink);
+      text-align: left;
+    }
+    .essay p:last-child { margin-bottom: 0; }
+    .essay .lead::first-letter {
+      float: left;
+      font-size: 38pt;
+      font-weight: 700;
+      line-height: 0.86;
+      padding-right: 2.4mm;
+      padding-top: 0.8mm;
+      color: var(--blue);
+      letter-spacing: -0.04em;
+    }
+    .page-accent {
+      width: 18mm;
+      height: 1mm;
+      border-radius: 99px;
+      background: linear-gradient(90deg, var(--blue), var(--green));
+      margin-bottom: 7mm;
+    }
+
+    /* ---------- Visual aid page ---------- */
+    .aid-title {
+      margin: 0 0 2.5mm;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+      font-size: 24pt;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+    .aid-sub {
+      margin: 0 0 8mm;
+      font-size: 9.6pt;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .aid-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5mm;
+    }
+    .aid-card {
+      border: 0.3mm solid var(--line);
+      border-radius: 5mm;
+      padding: 5.5mm 6mm 5mm;
+      background: #fbfbfd;
+    }
+    .aid-card-head {
+      display: flex;
+      align-items: center;
+      gap: 2.5mm;
+      margin-bottom: 4mm;
+    }
+    .aid-dot {
+      width: 2.6mm;
+      height: 2.6mm;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .aid-dot.red { background: var(--red); }
+    .aid-dot.orange { background: var(--orange); }
+    .aid-dot.purple { background: var(--purple); }
+    .aid-dot.green { background: var(--green); }
+    .aid-card h3 {
+      margin: 0;
+      font-size: 13pt;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+    .aid-row {
+      display: grid;
+      grid-template-columns: 25mm 1fr;
+      gap: 2.5mm;
+      padding: 2.6mm 0;
+      border-top: 0.25mm solid #efeff2;
+    }
+    .aid-row:first-of-type { border-top: none; padding-top: 0; }
+    .aid-row .k {
+      font-size: 6.9pt;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--soft);
+      padding-top: 0.7mm;
+    }
+    .aid-row .v {
+      font-size: 9.2pt;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+    .aid-card.winwin {
+      border-color: rgba(36, 138, 61, 0.35);
+      background: linear-gradient(160deg, #f4fbf6, #fbfefc);
+    }
+    .aid-card.lose-lose {
+      background: #fcfbfa;
+    }
+
+    .refs-block {
+      margin-top: 12mm;
+      padding-top: 6mm;
+      border-top: 0.3mm solid var(--line);
+    }
+    .refs-title {
+      font-size: 8pt;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 4mm;
+    }
+    .ref-item {
+      margin-bottom: 3.8mm;
+      font-size: 8.7pt;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+    .ref-item:last-child { margin-bottom: 0; }
+    .ref-item strong { color: var(--ink); font-weight: 600; }
+    .ref-item a {
+      color: var(--blue);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    .ref-item .url {
+      display: block;
+      margin-top: 0.7mm;
+      font-size: 7.5pt;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= PAGE 1 · COVER ================= -->
+  <section class="page cover">
+    <div class="cover-top">
+      <div class="brand"><span class="brand-mark"></span>Wise Up</div>
+      <div class="meta">Intermediate 2 - Book 2</div>
+    </div>
+
+    <div class="cover-main">
+      <svg class="venn" viewBox="0 0 220 140" role="img" aria-label="Objectives and relationship overlapping in a win-win agreement">
+        <defs>
+          <linearGradient id="vennBlue" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0071e3"/>
+            <stop offset="1" stop-color="#64d2ff"/>
+          </linearGradient>
+          <linearGradient id="vennGreen" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#34c759"/>
+            <stop offset="1" stop-color="#a7f3d0"/>
+          </linearGradient>
+          <linearGradient id="vennLens" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0a84c8"/>
+            <stop offset="1" stop-color="#2ea86a"/>
+          </linearGradient>
+          <clipPath id="vennClipBlue"><circle cx="82" cy="70" r="52"/></clipPath>
+        </defs>
+        <circle cx="82" cy="70" r="52" fill="url(#vennBlue)"/>
+        <circle cx="138" cy="70" r="52" fill="url(#vennGreen)"/>
+        <circle cx="138" cy="70" r="52" fill="url(#vennLens)" clip-path="url(#vennClipBlue)"/>
+        <circle cx="110" cy="70" r="19" fill="#ffffff"/>
+        <path d="M101.5 70.5l5.8 5.8L119.5 64.5" fill="none" stroke="#0071e3" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="cover-kicker">Written Project · Review 1–4 Part 1</div>
+      <h1>Does somebody always have to lose?</h1>
+      <div class="cover-sub">Time Management and Negotiation in Practice</div>
+      <div class="cover-author">
+        <div class="name">Nicolas Marques de Moura Barbosa</div>
+        <div class="course">Intermediate 2 · Book 2</div>
+      </div>
+    </div>
+
+    <div class="cover-bottom">
+      <span>Personal and Professional Development</span>
+      <span>2026</span>
+    </div>
+  </section>
+
+  <!-- ================= PAGE 2 · ESSAY 1 ================= -->
+  <section class="page">
+    <header class="page-head">
+      <div class="brand"><span class="brand-mark"></span>Wise Up</div>
+      <div class="head-meta">Written Project · Intermediate 2 - Book 2</div>
+    </header>
+
+    <div class="essay">
+      <div class="essay-kicker">Written Project - Review 1–4 Part 1</div>
+      <h1>Does somebody always have to lose?</h1>
+
+      <p class="lead">A negotiation agreement is a decision that two or more people make together, and it always has two sides: objectives and relationship. Objectives are the results each person wants to achieve, while the relationship is how the people involved treat each other and how they will work together after the negotiation. In a win-lose outcome, one person achieves their objective while the other loses; this can happen when someone is more powerful or aggressive, and it usually creates a bad relationship, which is the worst consequence. In a lose-win outcome, you give up your objective, so the other person wins. In a lose-lose outcome, neither side gets what they want because the negotiation fails. In my opinion, lose-lose is the most negative result, since both people lose time and trust. Therefore, a win-win agreement, which benefits both sides, is always the best option.</p>
+
+      <p>This year, I had a negotiation at B3 with my superintendent manager. We had a very important project to deliver in a short time, but our team did not have enough people, and the scope was too broad. My goal was to get more resources to finish the project on time without overloading the team. I wanted to adjust the team and receive more budget for tools that could accelerate the results. On the other hand, my manager wanted to deliver the critical project as fast as possible and reduce operational costs. Our relationship was professional, but it was based on trust and open communication, so I knew that I needed to present a solution, not only a problem.</p>
+    </div>
+
+    <footer class="page-foot">
+      <span>Nicolas Marques de Moura Barbosa</span>
+      <span>2 <span class="dot">·</span> 4</span>
+    </footer>
+  </section>
+
+  <!-- ================= PAGE 3 · ESSAY 2 ================= -->
+  <section class="page">
+    <header class="page-head">
+      <div class="brand"><span class="brand-mark"></span>Wise Up</div>
+      <div class="head-meta">Written Project · Intermediate 2 - Book 2</div>
+    </header>
+
+    <div class="page-accent"></div>
+
+    <div class="essay">
+      <p>If the negotiation had been win-lose, I could have put pressure on my manager, and I would have achieved my objective; however, our relationship would have become more difficult. In a lose-win outcome, I would have accepted all the conditions without arguing, and the project might have failed because of the lack of resources. In a lose-lose outcome, neither of us would have reached an agreement, so the project would have been late and our relationship would have been damaged. In my opinion, these outcomes would be worse than a win-win agreement, because one side would always feel that it had lost.</p>
+
+      <p>Fortunately, our real outcome was a win-win agreement. I explained the project data, and we agreed to adjust the team, increase the budget for tools, and adjust the scope. The results appeared quickly: our delivery time improved by about 67.8%, and we reduced operational costs. My manager won because the project was delivered faster and cheaper, and I won because I received more resources and a fairer scope. There was no loss in the objective or in the relationship; in fact, our relationship became stronger because he saw that I was bringing solutions.</p>
+
+      <p>From now on, I am going to prepare better for negotiations, since planning and data are the most important tools to convince someone. I believe that somebody does not always have to lose. Although a negotiation can involve losses, we should focus on common interests. Therefore, I advise you to listen to the other person's needs, show clear facts, and look for a solution that benefits both sides. As Fisher and Ury (1981) say, we should focus on interests, not positions. If we do that, we can turn a difficult problem into a win-win agreement.</p>
+    </div>
+
+    <footer class="page-foot">
+      <span>Nicolas Marques de Moura Barbosa</span>
+      <span>3 <span class="dot">·</span> 4</span>
+    </footer>
+  </section>
+
+  <!-- ================= PAGE 4 · VISUAL AID & REFERENCES ================= -->
+  <section class="page">
+    <header class="page-head">
+      <div class="brand"><span class="brand-mark"></span>Wise Up</div>
+      <div class="head-meta">Written Project · Intermediate 2 - Book 2</div>
+    </header>
+
+    <h2 class="aid-title">Visual Aid - Summary of Outcomes</h2>
+    <p class="aid-sub">A quick comparison of the four possible outcomes of a negotiation agreement, based on objectives and relationship.</p>
+
+    <div class="aid-grid">
+      <div class="aid-card">
+        <div class="aid-card-head">
+          <span class="aid-dot red"></span>
+          <h3>Win-lose</h3>
+        </div>
+        <div class="aid-row">
+          <div class="k">Objectives</div>
+          <div class="v">One side wins; the other loses.</div>
+        </div>
+        <div class="aid-row">
+          <div class="k">Relationship</div>
+          <div class="v">The relationship becomes weaker.</div>
+        </div>
+        <div class="aid-row">
+          <div class="k">Consequence</div>
+          <div class="v">Fast result, bad relationship.</div>
+        </div>
+      </div>
+
+      <div class="aid-card">
+        <div class="aid-card-head">
+          <span class="aid-dot orange"></span>
+          <h3>Lose-win</h3>
+        </div>
+        <div class="aid-row">
+          <div class="k">Objectives</div>
+          <div class="v">You give up your goal.</div>
+        </div>
+        <div class="aid-row">
+          <div class="k">Relationship</div>
+          <div class="v">The relationship becomes unbalanced.</div>
+        </div>
+        <div class="aid-row">
+          <div class="k">Consequence</div>
+          <div class="v">You feel frustrated.</div>
+        </div>
+      </div>
+
+      <div class="aid-card lose-lose">
+        <div class="aid-card-head">
+          <span class="aid-dot purple"></span>
+          <h3>Lose-lose</h3>
+        </div>
+        <div class="aid-row">
+          <div class="k">Objectives</div>
+          <div class="v">Neither side achieves the goal.</div>
+        </div>
+        <div class="aid-row">
+          <div class="k">Relationship</div>
+          <div class="v">Trust is damaged.</div>
+        </div>
+        <div class="aid-row">
+          <div class="k">Consequence</div>
+          <div class="v">The worst result.</div>
+        </div>
+      </div>
+
+      <div class="aid-card winwin">
+        <div class="aid-card-head">
+          <span class="aid-dot green"></span>
+          <h3>Win-win</h3>
+        </div>
+        <div class="aid-row">
+          <div class="k">Objectives</div>
+          <div class="v">Both sides achieve their main interests.</div>
+        </div>
+        <div class="aid-row">
+          <div class="k">Relationship</div>
+          <div class="v">Trust becomes stronger.</div>
+        </div>
+        <div class="aid-row">
+          <div class="k">Consequence</div>
+          <div class="v">The fairest result.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="refs-block">
+      <div class="refs-title">References</div>
+      <div class="ref-item">
+        <strong>Fisher, R., &amp; Ury, W. (1981).</strong> <em>Getting to Yes: Negotiating Agreement Without Giving In.</em> Boston: Houghton Mifflin.
+        <span class="url"><a href="https://www.penguinrandomhouse.com/books/324551/getting-to-yes-by-roger-fisher-and-william-ury/" target="_blank" rel="noopener">https://www.penguinrandomhouse.com/books/324551/getting-to-yes-by-roger-fisher-and-william-ury/</a></span>
+      </div>
+      <div class="ref-item">
+        <strong>Project Management Institute. (2021).</strong> <em>A Guide to the Project Management Body of Knowledge (PMBOK® Guide)</em> (7th ed.). Project Management Institute.
+        <span class="url"><a href="https://www.pmi.org/pmbok-guide-standards" target="_blank" rel="noopener">https://www.pmi.org/pmbok-guide-standards</a></span>
+      </div>
+    </div>
+
+    <footer class="page-foot">
+      <span>Nicolas Marques de Moura Barbosa</span>
+      <span>4 <span class="dot">·</span> 4</span>
+    </footer>
+  </section>
+
+</body>
+</html>
