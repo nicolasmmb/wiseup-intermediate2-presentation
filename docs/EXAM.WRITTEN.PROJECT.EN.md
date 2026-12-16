@@ -1,7 +1,7 @@
 # Does somebody always have to lose?
 
-**Written Project — Review 1–4 Part 1**
-*Nicolas Marques de Moura Barbosa*
+**Written Project - Review 1–4 Part 1**
+_Nicolas Marques de Moura Barbosa_
 
 A negotiation agreement is a decision that two or more people make together, and it always has two sides: objectives and relationship. Objectives are the results each person wants to achieve, while the relationship is how the people involved treat each other and how they will work together after the negotiation. In a win-lose outcome, one person achieves their objective while the other loses; this can happen when someone is more powerful or aggressive, and it usually creates a bad relationship, which is the worst consequence. In a lose-win outcome, you give up your objective, so the other person wins. In a lose-lose outcome, neither side gets what they want because the negotiation fails. In my opinion, lose-lose is the most negative result, since both people lose time and trust. Therefore, a win-win agreement, which benefits both sides, is always the best option.
 
@@ -15,19 +15,19 @@ From now on, I am going to prepare better for negotiations, since planning and d
 
 ---
 
-**Visual Aid — Summary of Outcomes**
+**Visual Aid - Summary of Outcomes**
 
-| Outcome | Objectives | Relationship | Consequence |
-|---|---|---|---|
-| Win-lose | One side wins; the other loses. | The relationship becomes weaker. | Fast result, bad relationship. |
-| Lose-win | You give up your goal. | The relationship becomes unbalanced. | You feel frustrated. |
-| Lose-lose | Neither side achieves the goal. | Trust is damaged. | The worst result. |
-| Win-win | Both sides achieve their main interests. | Trust becomes stronger. | The fairest result. |
+| Outcome   | Objectives                               | Relationship                         | Consequence                    |
+| --------- | ---------------------------------------- | ------------------------------------ | ------------------------------ |
+| Win-lose  | One side wins; the other loses.          | The relationship becomes weaker.     | Fast result, bad relationship. |
+| Lose-win  | You give up your goal.                   | The relationship becomes unbalanced. | You feel frustrated.           |
+| Lose-lose | Neither side achieves the goal.          | Trust is damaged.                    | The worst result.              |
+| Win-win   | Both sides achieve their main interests. | Trust becomes stronger.              | The fairest result.            |
 
 ---
 
 **References**
 
-Fisher, R., & Ury, W. (1981). *Getting to Yes: Negotiating Agreement Without Giving In*. Boston: Houghton Mifflin. https://www.penguinrandomhouse.com/books/324551/getting-to-yes-by-roger-fisher-and-william-ury/
+Fisher, R., & Ury, W. (1981). _Getting to Yes: Negotiating Agreement Without Giving In_. Boston: Houghton Mifflin. https://www.penguinrandomhouse.com/books/324551/getting-to-yes-by-roger-fisher-and-william-ury/
 
-Project Management Institute. (2021). *A Guide to the Project Management Body of Knowledge (PMBOK® Guide)* (7th ed.). Project Management Institute. https://www.pmi.org/pmbok-guide-standards
+Project Management Institute. (2021). _A Guide to the Project Management Body of Knowledge (PMBOK® Guide)_ (7th ed.). Project Management Institute. https://www.pmi.org/pmbok-guide-standards

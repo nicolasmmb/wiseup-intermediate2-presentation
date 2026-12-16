@@ -1,4 +1,4 @@
-# WISE UP — EXAM GUIDELINES — INTERMEDIATE 2—BOOK 2
+# WISE UP - EXAM GUIDELINES - INTERMEDIATE 2-BOOK 2
 
 _(Handwritten on the page: Nicolas Marques de Moura Barbosa)_
 
@@ -20,7 +20,7 @@ Your exam has two parts:
 - The written project should attract the readers' attention! Use **pictures, illustrations, diagrams, tables, or any visual aid** that can make the book more appealing.
 - No book is written without research. **Read other books, articles, or news that may help you develop the topic, but don't forget to mention the source!** It's perfectly OK to quote or to refer to other authors, but it's not OK to simply copy other people's work.
 
-### Guidelines—Intermediate 2
+### Guidelines-Intermediate 2
 
 #### Review 1–4 Part 1: Does somebody always have to lose?
 
@@ -67,7 +67,7 @@ The project will be evaluated based on the following criteria:
 - Research, design, and task completion: 2.5 points
 - Vocabulary appropriateness and spelling: 2.5 points
 - Grammar appropriateness and sentence construction: 2.5 points
-- Language items—relative pronouns (who, that, which), modal verbs and modal expressions, connectors, giving advice, will and be going to, time expressions, comparative and superlative forms, expressing opinion: 2.5 points
+- Language items-relative pronouns (who, that, which), modal verbs and modal expressions, connectors, giving advice, will and be going to, time expressions, comparative and superlative forms, expressing opinion: 2.5 points
 
 ## Project Presentation
 
@@ -79,7 +79,7 @@ The project will be evaluated based on the following criteria:
 - Find proverbs, sayings, or quotations that relate to the content.
 - Be creative! You may add videos, animations, or songs to your presentation.
 
-### Guidelines—Intermediate 2
+### Guidelines-Intermediate 2
 
 #### Review 1–4 Part 1: Does somebody always have to lose?
 

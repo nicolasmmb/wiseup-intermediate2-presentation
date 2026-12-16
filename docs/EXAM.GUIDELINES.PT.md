@@ -1,4 +1,4 @@
-# WISE UP — DIRETRIZES DA PROVA — INTERMEDIATE 2—BOOK 2
+# WISE UP - DIRETRIZES DA PROVA - INTERMEDIATE 2-BOOK 2
 
 _(Escrito à mão na página: Nicolas Marques de Moura Barbosa)_
 
@@ -20,7 +20,7 @@ Sua prova tem duas partes:
 - O projeto escrito deve atrair a atenção dos leitores! Use **imagens, ilustrações, diagramas, tabelas ou qualquer recurso visual** que possa tornar o livro mais atraente.
 - Nenhum livro é escrito sem pesquisa. **Leia outros livros, artigos ou notícias que possam ajudar você a desenvolver o tema, mas não esqueça de mencionar a fonte!** Não há problema algum em citar ou fazer referência a outros autores, mas não é aceitável simplesmente copiar o trabalho de outras pessoas.
 
-### Diretrizes—Intermediate 2
+### Diretrizes-Intermediate 2
 
 #### Review 1–4 Part 1: Alguém sempre tem que perder?
 
@@ -67,7 +67,7 @@ O projeto será avaliado com base nos seguintes critérios:
 - Pesquisa, design e conclusão da tarefa: 2,5 pontos
 - Adequação do vocabulário e ortografia: 2,5 pontos
 - Adequação gramatical e construção das frases: 2,5 pontos
-- Itens linguísticos—pronomes relativos (who, that, which), verbos modais e expressões modais, conectores, dar conselhos, will e be going to, expressões de tempo, formas comparativas e superlativas, expressar opinião: 2,5 pontos
+- Itens linguísticos-pronomes relativos (who, that, which), verbos modais e expressões modais, conectores, dar conselhos, will e be going to, expressões de tempo, formas comparativas e superlativas, expressar opinião: 2,5 pontos
 
 ## Apresentação do Projeto
 
@@ -79,7 +79,7 @@ O projeto será avaliado com base nos seguintes critérios:
 - Encontre provérbios, ditados ou citações que se relacionem com o conteúdo.
 - Seja criativo! Você pode adicionar vídeos, animações ou músicas à sua apresentação.
 
-### Diretrizes—Intermediate 2
+### Diretrizes-Intermediate 2
 
 #### Review 1–4 Part 1: Alguém sempre tem que perder?
 

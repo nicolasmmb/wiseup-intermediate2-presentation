@@ -1,7 +1,7 @@
 # Alguém sempre tem que perder?
 
-**Projeto Escrito — Review 1–4 Part 1**
-*Nicolas Marques de Moura Barbosa*
+**Projeto Escrito - Review 1–4 Part 1**
+_Nicolas Marques de Moura Barbosa_
 
 Um acordo de negociação é uma decisão que duas ou mais pessoas tomam juntas, e sempre tem dois lados: objetivos e relacionamento. Os objetivos são os resultados que cada pessoa quer alcançar, enquanto o relacionamento é a forma como as pessoas envolvidas tratam umas às outras e como vão trabalhar juntas depois da negociação. Em um desfecho ganha-perde, uma pessoa alcança o seu objetivo enquanto a outra perde; isso pode acontecer quando alguém é mais poderoso ou agressivo, e costuma criar um relacionamento ruim, que é a pior consequência. Em um desfecho perde-ganha, você abre mão do seu objetivo, então a outra pessoa ganha. Em um desfecho perde-perde, nenhum dos lados consegue o que quer porque a negociação fracassa. Na minha opinião, perde-perde é o resultado mais negativo, já que as duas pessoas perdem tempo e confiança. Portanto, um acordo ganha-ganha, que beneficia os dois lados, é sempre a melhor opção.
 
@@ -15,19 +15,19 @@ Daqui em diante, vou me preparar melhor para negociações, já que planejamento
 
 ---
 
-**Recurso Visual — Resumo dos Desfechos**
+**Recurso Visual - Resumo dos Desfechos**
 
-| Desfecho | Objetivos | Relacionamento | Consequência |
-|---|---|---|---|
-| Ganha-perde | Um lado ganha; o outro perde. | O relacionamento enfraquece. | Resultado rápido, relacionamento ruim. |
-| Perde-ganha | Você abre mão do seu objetivo. | O relacionamento fica desequilibrado. | Você se sente frustrado. |
-| Perde-perde | Nenhum dos lados alcança o objetivo. | A confiança é abalada. | O pior resultado. |
-| Ganha-ganha | Os dois lados alcançam seus principais interesses. | A confiança se fortalece. | O resultado mais justo. |
+| Desfecho    | Objetivos                                          | Relacionamento                        | Consequência                           |
+| ----------- | -------------------------------------------------- | ------------------------------------- | -------------------------------------- |
+| Ganha-perde | Um lado ganha; o outro perde.                      | O relacionamento enfraquece.          | Resultado rápido, relacionamento ruim. |
+| Perde-ganha | Você abre mão do seu objetivo.                     | O relacionamento fica desequilibrado. | Você se sente frustrado.               |
+| Perde-perde | Nenhum dos lados alcança o objetivo.               | A confiança é abalada.                | O pior resultado.                      |
+| Ganha-ganha | Os dois lados alcançam seus principais interesses. | A confiança se fortalece.             | O resultado mais justo.                |
 
 ---
 
 **Referências**
 
-Fisher, R., & Ury, W. (1981). *Getting to Yes: Negotiating Agreement Without Giving In*. Boston: Houghton Mifflin. https://www.penguinrandomhouse.com/books/324551/getting-to-yes-by-roger-fisher-and-william-ury/
+Fisher, R., & Ury, W. (1981). _Getting to Yes: Negotiating Agreement Without Giving In_. Boston: Houghton Mifflin. https://www.penguinrandomhouse.com/books/324551/getting-to-yes-by-roger-fisher-and-william-ury/
 
-Project Management Institute. (2021). *A Guide to the Project Management Body of Knowledge (PMBOK® Guide)* (7th ed.). Project Management Institute. https://www.pmi.org/pmbok-guide-standards
+Project Management Institute. (2021). _A Guide to the Project Management Body of Knowledge (PMBOK® Guide)_ (7th ed.). Project Management Institute. https://www.pmi.org/pmbok-guide-standards
