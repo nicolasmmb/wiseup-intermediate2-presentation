@@ -1,6 +1,6 @@
 # WISE UP — EXAM GUIDELINES — INTERMEDIATE 2—BOOK 2
 
-*(Handwritten on the page: Nicolas Marques da Mota Barbosa)*
+_(Handwritten on the page: Nicolas Marques da Moura Barbosa)_
 
 ## Time Management and Negotiation in Practice
 
