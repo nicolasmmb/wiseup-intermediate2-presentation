@@ -642,6 +642,254 @@
                 color: var(--tertiary);
             }
 
+            /* ---------- Icons (Lucide, masked so they inherit color) ---------- */
+            /* ---------- Title emblem: two sides overlapping ---------- */
+            .title-emblem {
+                position: relative;
+                width: 138px;
+                height: 104px;
+                margin-bottom: 18px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                opacity: 0;
+                animation: wordIn 0.8s var(--ease-out) 0.05s forwards;
+            }
+            .title-emblem::before {
+                content: '';
+                position: absolute;
+                width: 176px;
+                height: 176px;
+                border-radius: 50%;
+                background: radial-gradient(circle, rgba(0, 113, 227, 0.09), rgba(52, 199, 89, 0.04) 45%, transparent 68%);
+            }
+            .venn {
+                position: relative;
+                z-index: 2;
+                width: 128px;
+                height: 88px;
+                animation: floatY 5s ease-in-out infinite;
+            }
+            .venn-circle {
+                position: absolute;
+                top: 8px;
+                width: 72px;
+                height: 72px;
+                border-radius: 50%;
+            }
+            .venn-blue {
+                left: 2px;
+                background: linear-gradient(135deg, #0071e3, #64d2ff);
+                box-shadow: 0 10px 24px rgba(0, 113, 227, 0.24);
+            }
+            .venn-green {
+                right: 2px;
+                background: linear-gradient(135deg, #34c759, #a7f3d0);
+                box-shadow: 0 10px 24px rgba(52, 199, 89, 0.22);
+                mix-blend-mode: multiply;
+                opacity: 0.9;
+            }
+            .venn-check {
+                position: absolute;
+                left: 50%;
+                top: 50%;
+                transform: translate(-50%, -50%);
+                width: 34px;
+                height: 34px;
+                border-radius: 50%;
+                background: #fff;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: #0071e3;
+            }
+            .venn-check svg { width: 18px; height: 18px; display: block; }
+            @keyframes floatY {
+                0%, 100% { transform: translateY(0); }
+                50% { transform: translateY(-6px); }
+            }
+
+            /* ---------- Situation illustration: project dashboard ---------- */
+            .situation-grid {
+                display: grid;
+                grid-template-columns: 1.2fr 0.8fr;
+                gap: 36px;
+                align-items: center;
+            }
+            .situation-grid .bullets { gap: 12px; }
+            .situation-grid .bullets li {
+                font-size: 23px;
+                padding: 14px 20px 14px 46px;
+            }
+            .situation-grid .bullets li::before {
+                left: 22px;
+                width: 9px;
+                height: 9px;
+            }
+            .illustration-panel {
+                background: linear-gradient(160deg, #fbfcfe, #eef4fb);
+                border: 1px solid var(--line);
+                border-radius: 28px;
+                box-shadow: 0 6px 26px rgba(0, 0, 0, 0.05);
+                padding: 22px;
+                height: 336px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                box-sizing: border-box;
+            }
+            .project-art {
+                width: 100%;
+                max-width: 300px;
+                background: #fff;
+                border: 1px solid rgba(0, 0, 0, 0.06);
+                border-radius: 22px;
+                padding: 16px 18px 14px;
+                box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+                box-sizing: border-box;
+            }
+            .proj-top {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                margin-bottom: 8px;
+            }
+            .proj-dots { display: flex; gap: 5px; }
+            .proj-dots i { width: 8px; height: 8px; border-radius: 50%; display: block; }
+            .proj-dots i:nth-child(1) { background: #ff5f57; }
+            .proj-dots i:nth-child(2) { background: #febc2e; }
+            .proj-dots i:nth-child(3) { background: #28c840; }
+            .proj-title {
+                font-size: 15px;
+                font-weight: 700;
+                letter-spacing: -0.01em;
+                color: var(--text);
+            }
+            .proj-badge {
+                margin-left: auto;
+                font-size: 10px;
+                font-weight: 700;
+                letter-spacing: 0.06em;
+                text-transform: uppercase;
+                color: var(--orange);
+                background: rgba(201, 52, 0, 0.09);
+                padding: 4px 8px;
+                border-radius: 999px;
+            }
+            .proj-row {
+                padding: 10px 0;
+                border-top: 1px solid rgba(0, 0, 0, 0.05);
+            }
+            .proj-row-head {
+                display: flex;
+                justify-content: space-between;
+                align-items: baseline;
+                font-size: 13px;
+                font-weight: 600;
+                margin-bottom: 8px;
+                color: var(--text);
+            }
+            .proj-row-head .state {
+                font-size: 10px;
+                font-weight: 700;
+                text-transform: uppercase;
+                letter-spacing: 0.06em;
+            }
+            .state.red { color: var(--red); }
+            .state.orange { color: var(--orange); }
+            .state.purple { color: var(--purple); }
+            .gantt {
+                position: relative;
+                height: 16px;
+                background: rgba(0, 0, 0, 0.04);
+                border-radius: 6px;
+                overflow: hidden;
+            }
+            .gantt-bar {
+                position: absolute;
+                top: 5px;
+                height: 6px;
+                border-radius: 99px;
+            }
+            .gantt-bar.g1 { left: 8px; width: 50%; background: #64d2ff; }
+            .gantt-bar.g2 { left: 40%; width: 42%; background: var(--blue); }
+            .gantt-deadline {
+                position: absolute;
+                right: 10px;
+                top: 2px;
+                bottom: 2px;
+                width: 3px;
+                border-radius: 99px;
+                background: var(--red);
+            }
+            .avatars { display: flex; align-items: center; }
+            .avatar {
+                width: 26px;
+                height: 26px;
+                border-radius: 50%;
+                border: 2px solid #fff;
+                margin-left: -6px;
+                background: linear-gradient(135deg, #0071e3, #64d2ff);
+            }
+            .avatar:first-child { margin-left: 0; }
+            .avatar.a2 { background: linear-gradient(135deg, #6e5bc5, #bf5af2); }
+            .avatar.a3 { background: linear-gradient(135deg, #34c759, #a7f3d0); }
+            .avatar.avatar-empty {
+                background: #fff;
+                border: 1.5px dashed #b8b8bf;
+                color: var(--tertiary);
+                font-size: 14px;
+                font-weight: 600;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .scope-list { display: flex; flex-direction: column; gap: 5px; }
+            .scope-line {
+                height: 6px;
+                border-radius: 99px;
+                background: linear-gradient(90deg, rgba(110, 91, 197, 0.55), rgba(110, 91, 197, 0.18));
+            }
+            .scope-line.w1 { width: 92%; }
+            .scope-line.w2 { width: 78%; }
+            .scope-line.w3 { width: 86%; }
+            .scope-line.w4 { width: 64%; }
+
+            /* ---------- Win-win before/after chart ---------- */
+            .time-chart {
+                display: flex;
+                align-items: flex-end;
+                justify-content: center;
+                gap: 30px;
+                height: 102px;
+                margin: 0 auto 16px;
+            }
+            .time-col {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-end;
+            }
+            .time-bar {
+                width: 54px;
+                border-radius: 10px 10px 5px 5px;
+                transform: scaleY(0);
+                transform-origin: bottom;
+                transition: transform 0.7s var(--ease-out);
+            }
+            .time-bar.before { height: 72px; background: #e5e5ea; transition-delay: 0.10s; }
+            .time-bar.after { height: 23px; background: linear-gradient(180deg, #64d2ff, #0071e3); transition-delay: 0.30s; }
+            .stat-card.visible .time-bar { transform: scaleY(1); }
+            .time-label {
+                margin-top: 7px;
+                font-size: 11px;
+                font-weight: 700;
+                color: var(--tertiary);
+                text-transform: uppercase;
+                letter-spacing: 0.09em;
+            }
+
             /* ---------- Reveal chrome ---------- */
             .reveal .progress {
                 color: var(--blue);
@@ -665,6 +913,7 @@
 
             @media (prefers-reduced-motion: reduce) {
                 .words .word,
+                .title-emblem,
                 .title-slide .kicker {
                     opacity: 1 !important;
                     transform: none !important;
@@ -692,6 +941,15 @@
                 <!-- 1. TITLE -->
                 <section class="title-slide" data-transition="fade">
                     <div class="slide-inner">
+                        <div class="title-emblem" aria-hidden="true">
+                            <div class="venn">
+                                <span class="venn-circle venn-blue"></span>
+                                <span class="venn-circle venn-green"></span>
+                                <span class="venn-check">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.3 4.3L19 7"/></svg>
+                                </span>
+                            </div>
+                        </div>
                         <div class="kicker">Review 1–4 · Part 1</div>
                         <h1 class="words">
                             Does somebody always have to lose?
@@ -700,7 +958,7 @@
                             Time Management and Negotiation in Practice
                         </p>
                         <p class="name">
-                            Nicolas Marques de Moura Barbosa · Intermediate 2 -
+                            Nicolas Marques de Moura Barbosa · Intermediate 2 —
                             Book 2
                         </p>
                     </div>
@@ -909,40 +1167,90 @@
                     <div class="slide-inner">
                         <div class="kicker">Part 2 · Describe a Situation</div>
                         <h2 class="words">A critical project at B3</h2>
-                        <ul class="bullets">
-                            <li
-                                class="fragment fade-up"
-                                data-fragment-index="0"
+                        <div class="situation-grid">
+                            <ul class="bullets">
+                                <li
+                                    class="fragment fade-up"
+                                    data-fragment-index="0"
+                                >
+                                    A very important project to deliver in a
+                                    <strong>short period of time</strong>.
+                                </li>
+                                <li
+                                    class="fragment fade-up"
+                                    data-fragment-index="1"
+                                >
+                                    Our team did not have
+                                    <strong>enough people</strong>.
+                                </li>
+                                <li
+                                    class="fragment fade-up"
+                                    data-fragment-index="2"
+                                >
+                                    The
+                                    <strong
+                                        >scope of the activities was too
+                                        broad</strong
+                                    >.
+                                </li>
+                                <li
+                                    class="fragment fade-up"
+                                    data-fragment-index="3"
+                                >
+                                    So I talked to my
+                                    <strong>superintendent manager</strong> to
+                                    find a solution.
+                                </li>
+                            </ul>
+                            <div
+                                class="illustration-panel fragment fade-up"
+                                data-fragment-index="4"
+                                aria-hidden="true"
                             >
-                                A very important project to deliver in a
-                                <strong>short period of time</strong>.
-                            </li>
-                            <li
-                                class="fragment fade-up"
-                                data-fragment-index="1"
-                            >
-                                Our team did not have
-                                <strong>enough people</strong>.
-                            </li>
-                            <li
-                                class="fragment fade-up"
-                                data-fragment-index="2"
-                            >
-                                The
-                                <strong
-                                    >scope of the activities was too
-                                    broad</strong
-                                >.
-                            </li>
-                            <li
-                                class="fragment fade-up"
-                                data-fragment-index="3"
-                            >
-                                So I talked to my
-                                <strong>superintendent manager</strong> to find
-                                a solution.
-                            </li>
-                        </ul>
+                                <div class="project-art">
+                                    <div class="proj-top">
+                                        <span class="proj-dots"><i></i><i></i><i></i></span>
+                                        <span class="proj-title">Critical project</span>
+                                        <span class="proj-badge">At risk</span>
+                                    </div>
+                                    <div class="proj-row">
+                                        <div class="proj-row-head">
+                                            <span>Deadline</span>
+                                            <span class="state red">Tight</span>
+                                        </div>
+                                        <div class="gantt">
+                                            <div class="gantt-bar g1"></div>
+                                            <div class="gantt-bar g2"></div>
+                                            <div class="gantt-deadline"></div>
+                                        </div>
+                                    </div>
+                                    <div class="proj-row">
+                                        <div class="proj-row-head">
+                                            <span>Team</span>
+                                            <span class="state orange">Understaffed</span>
+                                        </div>
+                                        <div class="avatars">
+                                            <span class="avatar"></span>
+                                            <span class="avatar a2"></span>
+                                            <span class="avatar a3"></span>
+                                            <span class="avatar avatar-empty">+</span>
+                                        </div>
+                                    </div>
+                                    <div class="proj-row">
+                                        <div class="proj-row-head">
+                                            <span>Scope</span>
+                                            <span class="state purple">Too broad</span>
+                                        </div>
+                                        <div class="scope-list">
+                                            <span class="scope-line w1"></span>
+                                            <span class="scope-line w2"></span>
+                                            <span class="scope-line w3"></span>
+                                            <span class="scope-line w4"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                     <aside class="notes">
                         This year I had a negotiation at B3. We had a very
@@ -1163,6 +1471,16 @@
                                 class="stat-card fragment fade-up"
                                 data-fragment-index="0"
                             >
+                                <div class="time-chart" aria-hidden="true">
+                                    <div class="time-col">
+                                        <div class="time-bar before"></div>
+                                        <span class="time-label">Before</span>
+                                    </div>
+                                    <div class="time-col">
+                                        <div class="time-bar after"></div>
+                                        <span class="time-label">After</span>
+                                    </div>
+                                </div>
                                 <div class="stat-number">
                                     <span
                                         data-counter
@@ -1359,7 +1677,7 @@
                             </div>
                         </div>
                         <p class="name">
-                            Nicolas Marques de Moura Barbosa · Intermediate 2 -
+                            Nicolas Marques de Moura Barbosa · Intermediate 2 —
                             Book 2
                         </p>
                     </div>
@@ -1392,6 +1710,7 @@
         .words .word { opacity: 1 !important; transform: none !important; filter: none !important; animation: none !important; }
         .title-slide .kicker { opacity: 1 !important; animation: none !important; }
         .reveal .slides section .fragment { opacity: 1 !important; visibility: visible !important; transform: none !important; filter: none !important; }
+        .time-bar { transform: scaleY(1) !important; }
       `;
                 document.head.appendChild(s);
             }
